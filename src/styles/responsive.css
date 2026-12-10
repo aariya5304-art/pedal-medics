@@ -1,0 +1,20 @@
+@media (min-width: 640px) {
+  .enquiry-form { padding: 2rem; }
+  .enquiry-form fieldset { grid-template-columns: 1fr 1fr; }
+  .enquiry-form fieldset > :is(.service-choices, .btn), .field:has(textarea) { grid-column: 1 / -1; }
+}
+@media (min-width: 768px) {
+  .nav-links { display: flex; }
+  .menu-toggle, .mobile-menu { display: none; }
+  .hero-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .why-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid { grid-template-columns: 2fr 1fr 2fr; }
+}
+@media (min-width: 1024px) {
+  .section { padding-block: 5rem; }
+  .hero { padding-block: 5rem; }
+  .hero-grid { gap: 4rem; }
+  .services-layout { grid-template-columns: 1fr 320px; }
+  .estimator { position: sticky; top: 100px; }
+  .contact { grid-template-columns: 1fr 1.5fr; gap: 4rem; }
+}

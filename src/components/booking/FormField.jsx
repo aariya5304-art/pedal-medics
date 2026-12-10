@@ -1,0 +1,13 @@
+// Label + control + error. `as` can be 'input', 'select' or 'textarea'.
+function FormField({ id, label, error, as: Control = 'input', ...props }) {
+  return (
+    <div className="field">
+      <label htmlFor={id}>{label}</label>
+      <Control id={id} name={id} aria-invalid={Boolean(error)}
+        aria-describedby={error ? `${id}-error` : undefined} {...props} />
+      {error && <p className="error" id={`${id}-error`}>{error}</p>}
+    </div>
+  )
+}
+
+export default FormField

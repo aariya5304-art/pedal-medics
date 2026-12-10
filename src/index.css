@@ -1,0 +1,12 @@
+/* Single entry point for all styles. Order matters: variables first. */
+@import './styles/variables.css';
+@import './styles/global.css';
+@import './styles/navbar.css';
+@import './styles/mobile-menu.css';
+@import './styles/hero.css';
+@import './styles/about.css';
+@import './styles/services.css';
+@import './styles/estimator.css';
+@import './styles/contact.css';
+@import './styles/footer.css';
+@import './styles/responsive.css';

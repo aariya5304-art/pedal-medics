@@ -1,0 +1,4 @@
+.about p { max-width: 65ch; font-size: 1.125rem; }
+.why { background: var(--color-light); }
+.why-grid { display: grid; gap: 2rem; }
+.why-grid svg { color: var(--color-accent); width: 32px; height: 32px; margin-bottom: .5rem; }

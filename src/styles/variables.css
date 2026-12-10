@@ -1,0 +1,22 @@
+:root {
+  /* Brand colours */
+  --color-primary: #142d46;
+  --color-secondary: #254967;
+  --color-accent: #ef3038;
+  --color-accent-strong: #cf1f27; /* readable behind or as small text */
+  --shadow: 0 8px 24px rgb(20 45 70 / 0.1);
+  --color-success: #16a36a;
+  --color-white: #ffffff;
+  --color-light: #f3f6f9;
+  --color-charcoal: #202b38;
+  --color-border: #dce3ea;
+  --color-muted: #64748b;
+
+  /* Typography */
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Layout */
+  --container-width: 1200px;
+  --space: 1rem;
+}
