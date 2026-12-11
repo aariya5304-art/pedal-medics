@@ -5,6 +5,8 @@
 .field { display: grid; gap: .35rem; align-content: start; }
 .field label, #services-label { font-weight: 600; }
 .field input, .field select, .field textarea { width: 100%; min-width: 0; min-height: 48px; padding: .65rem .8rem; font: inherit; border: 1px solid var(--color-muted); border-radius: 8px; background: var(--color-white); color: inherit; transition: border-color .2s, box-shadow .2s; }
+.field :is(input, select, textarea)::placeholder { color: #64748b; opacity: 1; }
+.field-error { min-height: 1.35rem; }
 .field :is(input, select, textarea):focus { border-color: var(--color-primary); box-shadow: 0 0 0 3px rgb(20 45 70 / .15); }
 .field [aria-invalid="true"] { border: 2px solid var(--color-accent-strong); background: #fff6f6; }
 .error { color: #a9171e; font-size: .9rem; font-weight: 500; }
@@ -13,5 +15,6 @@
 .service-choices { background: var(--color-light); border-radius: 12px; padding: 1rem; }
 .service-choices label { display: grid; grid-template-columns: auto 1fr auto; gap: .75rem; align-items: center; min-height: 44px; cursor: pointer; }
 .service-choices input { width: 20px; height: 20px; accent-color: var(--color-accent-strong); }
+#services-error { min-height: 1.35rem; }
 .success { display: grid; justify-items: center; gap: .75rem; text-align: center; padding: 2.5rem 1.25rem; border: 2px solid var(--color-success); border-radius: 14px; box-shadow: var(--shadow); }
 .success > svg { color: var(--color-success); }

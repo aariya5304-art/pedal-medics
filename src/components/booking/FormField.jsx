@@ -5,7 +5,7 @@ function FormField({ id, label, error, as: Control = 'input', ...props }) {
       <label htmlFor={id}>{label}</label>
       <Control id={id} name={id} aria-invalid={Boolean(error)}
         aria-describedby={error ? `${id}-error` : undefined} {...props} />
-      {error && <p className="error" id={`${id}-error`}>{error}</p>}
+      <p className="error field-error" id={`${id}-error`} aria-live="polite">{error ?? ''}</p>
     </div>
   )
 }

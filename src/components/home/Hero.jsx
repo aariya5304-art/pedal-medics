@@ -13,6 +13,7 @@ function Hero() {
             <Link className="btn btn-primary" to="/contact">Book a repair</Link>
             <Link className="btn btn-light" to="/services">See services and prices</Link>
           </div>
+          <p className="hero-trust">Reliable bicycle care at transparent prices.</p>
         </div>
         <SafeImage className="hero-media" icon={Wrench} src="/images/hero-bicycle.jpg" alt="Bicycle in a repair workshop" />
       </div>

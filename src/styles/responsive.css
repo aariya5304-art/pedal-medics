@@ -5,6 +5,7 @@
 }
 @media (min-width: 768px) {
   .nav-links { display: flex; }
+  .hero-media { height: 360px; }
   .menu-toggle, .mobile-menu { display: none; }
   .hero-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
   .why-grid { grid-template-columns: repeat(3, 1fr); }
@@ -12,6 +13,7 @@
 }
 @media (min-width: 1024px) {
   .section { padding-block: 5rem; }
+  .hero-media { height: 420px; }
   .hero { padding-block: 5rem; }
   .hero-grid { gap: 4rem; }
   .services-layout { grid-template-columns: 1fr 320px; }

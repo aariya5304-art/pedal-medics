@@ -68,7 +68,8 @@ body { overflow-wrap: break-word; }
 .media { position: relative; }
 .media img.is-pending { position: absolute; opacity: 0; }
 
-html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+main, [id] { scroll-margin-top: 84px; }
 main:focus { outline: none; }
 .skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 20; background: var(--color-white); padding: .75rem 1rem; font-weight: 600; }
 .skip-link:focus { top: .5rem; }
